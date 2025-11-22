@@ -1,0 +1,7 @@
+{
+  "name": "MathMind AI Tutor",
+  "description": "A smart, interactive math tutoring application featuring text-based problem solving and a real-time voice mode for conversational learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
